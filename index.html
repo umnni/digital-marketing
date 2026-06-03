@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Marketing Services | UMNNI Advertising</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="aos-master/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandOrange: "#ff9900",
+            brandOrangeDark: "#e68700",
+            brandBlack: "#050505",
+            softOrange: "#fff7ea"
+          },
+          fontFamily: {
+            poppins: ["Poppins", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+  </style>
+</head>
+
+<body class="font-poppins bg-white text-brandBlack overflow-x-hidden">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b border-black/10">
+    <div class="max-w-7xl mx-auto px-4 lg:px-6">
+      <div class="h-16 lg:h-20 flex items-center justify-between relative">
+
+<a href="#home" class="z-10 flex items-center">
+  <img src="image/logo1.png" alt="UMNNI Logo" class="h-12 lg:h-20 w-auto object-contain">
+</a>
+        <nav class="hidden lg:flex absolute left-1/2 -translate-x-1/2 items-center gap-9">
+          <a href="#home" class="font-semibold hover:text-brandOrange transition">Home</a>
+          <a href="#growth" class="font-semibold hover:text-brandOrange transition">About</a>
+          <a href="#solutions" class="font-semibold hover:text-brandOrange transition">Services</a>
+          <a href="#why" class="font-semibold hover:text-brandOrange transition">Why Us</a>
+          <a href="#advanced" class="font-semibold hover:text-brandOrange transition">Advanced</a>
+          <a href="#contact" class="font-semibold hover:text-brandOrange transition">Contact</a>
+        </nav>
+
+        <a href="#contact" class="hidden lg:inline-flex bg-brandOrange text-white px-6 py-3 rounded-full font-bold shadow-lg hover:bg-black transition">
+          Free Consultation
+        </a>
+
+        <button id="menuBtn" class="lg:hidden text-3xl">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="hidden lg:hidden pb-5">
+        <nav class="flex flex-col gap-3 text-center bg-black text-white rounded-2xl p-5">
+          <a href="#home" class="mobile-link py-2 hover:text-brandOrange">Home</a>
+          <a href="#growth" class="mobile-link py-2 hover:text-brandOrange">About</a>
+          <a href="#solutions" class="mobile-link py-2 hover:text-brandOrange">Services</a>
+          <a href="#why" class="mobile-link py-2 hover:text-brandOrange">Why Us</a>
+          <a href="#advanced" class="mobile-link py-2 hover:text-brandOrange">Advanced</a>
+          <a href="#contact" class="mobile-link py-2 hover:text-brandOrange">Contact</a>
+          <a href="#contact" class="mobile-link mt-2 bg-brandOrange text-white py-3 rounded-full font-bold">
+            Free Consultation
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative min-h-[650px] lg:min-h-[720px] flex items-center text-white overflow-hidden">
+    <img src="image/hero section.jpg" class="absolute inset-0 w-full h-full object-cover -z-30" alt="Digital Marketing">
+
+    <div class="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-brandOrange/30 -z-20"></div>
+
+    <div class="max-w-7xl mx-auto px-4 lg:px-6 pt-8 pb-16 lg:pt-12 lg:pb-20">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+        <div data-aos="fade-right">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-white/10 text-yellow-300 font-bold mb-5">
+            <i class="bi bi-graph-up-arrow"></i> Digital Growth Partner
+          </div>
+
+          <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
+            Scale Your Brand With <span class="text-brandOrange">Performance Marketing</span>
+          </h1>
+
+          <p class="text-white/80 text-lg leading-8 max-w-2xl mb-8">
+            We create smart, conversion-focused digital campaigns that help your business get more visibility, better leads, and stronger brand recall.
+          </p>
+
+          <div class="flex flex-wrap gap-4">
+            <a href="#contact" class="bg-brandOrange px-7 py-3 rounded-full font-bold hover:bg-white hover:text-black transition">
+              Start Your Campaign
+            </a>
+            <a href="#solutions" class="border border-white/50 px-7 py-3 rounded-full font-bold hover:bg-white hover:text-black transition">
+              Explore Services
+            </a>
+          </div>
+
+          <div class="flex flex-wrap gap-3 mt-8">
+            <span class="bg-white/10 border border-white/10 px-4 py-3 rounded-xl font-semibold">
+              <i class="bi bi-check-circle-fill text-brandOrange"></i> ROI Focused
+            </span>
+            <span class="bg-white/10 border border-white/10 px-4 py-3 rounded-xl font-semibold">
+              <i class="bi bi-check-circle-fill text-brandOrange"></i> Data-Driven Strategy
+            </span>
+            <span class="bg-white/10 border border-white/10 px-4 py-3 rounded-xl font-semibold">
+              <i class="bi bi-check-circle-fill text-brandOrange"></i> PAN-India Reach
+            </span>
+          </div>
+        </div>
+
+        <div data-aos="fade-left" class="bg-white text-black rounded-3xl p-7 lg:p-9 shadow-2xl">
+          <h3 class="text-2xl font-extrabold mb-2">Get the Best Offer</h3>
+          <p class="text-gray-600 mb-6">Share your details and our team will help you choose the right digital marketing plan.</p>
+
+          <form id="heroform" method="POST" action="heroform.php" novalidate>
+            <input id="heroName" name="name" type="text" placeholder="Your Name" class="w-full mb-4 px-4 py-3 rounded-xl border focus:outline-brandOrange">
+            <input id="heroEmail" name="email" type="email" placeholder="Your Email" class="w-full mb-4 px-4 py-3 rounded-xl border focus:outline-brandOrange">
+            <input id="heroPhone" name="number" type="text" placeholder="Your Phone Number" class="w-full mb-4 px-4 py-3 rounded-xl border focus:outline-brandOrange">
+            <textarea id="heroMessage" name="message" rows="4" maxlength="250" placeholder="Tell us about your requirement" class="w-full mb-4 px-4 py-3 rounded-xl border focus:outline-brandOrange"></textarea>
+            <button class="w-full bg-brandOrange text-white py-3 rounded-full font-bold hover:bg-black transition">
+              Submit Request
+            </button>
+            <p id="heroFormMsg" class="text-center mt-3 font-semibold min-h-6"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- GROWTH -->
+<section id="growth" class="relative py-20 lg:py-28 bg-gradient-to-br from-[#ff9900] via-[#ffad25] to-[#ffc766] text-white overflow-hidden" data-aos="fade-up">
+  <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top_left,#000,transparent_35%)]"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 lg:px-6">
+    <div class="max-w-3xl mx-auto text-center mb-14">
+      <p class="inline-flex bg-black/20 backdrop-blur px-5 py-2 rounded-full font-bold mb-4">
+        <i class="bi bi-stars mr-2"></i> Growth System
+      </p>
+
+      <h2 class="text-3xl lg:text-5xl font-extrabold mb-5">
+        Dominate the Digital Landscape
+      </h2>
+
+      <p class="text-white/90 leading-8">
+        From awareness to conversion, we build campaigns that make your brand visible, memorable, and profitable across every digital touchpoint.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-7">
+
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/15+ years.png" alt="15+ Years Experience" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-award"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left">
+          <h5 class="text-2xl font-extrabold mb-3">15+ Years Experience</h5>
+          <p class="text-white/80 leading-7">Proven advertising expertise with campaigns designed for real business growth.</p>
+        </div>
+      </div>
+
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/roi.jpg" alt="ROI Focused" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-cash-coin"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left">
+          <h5 class="text-2xl font-extrabold mb-3">ROI Focused</h5>
+          <p class="text-white/80 leading-7">Every campaign is planned to generate better leads, better reach, and better returns.</p>
+        </div>
+      </div>
+
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/pan-india.jpg" alt="PAN-India Presence" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-broadcast"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left">
+          <h5 class="text-2xl font-extrabold mb-3">PAN-India Presence</h5>
+          <p class="text-white/80 leading-7">Reach your audience across cities, platforms, and high-performing digital channels.</p>
+        </div>
+      </div>
+
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/custom.jpg" alt="Custom Strategies" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-sliders"></i>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left">
+          <h5 class="text-2xl font-extrabold mb-3">Custom Strategies</h5>
+          <p class="text-white/80 leading-7">Marketing plans tailored according to your audience, budget, and business goals.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ <!-- WHY -->
+<section id="why" class="relative py-20 lg:py-28 bg-[#fff7ea] overflow-hidden" data-aos="fade-up">
+
+  <div class="relative max-w-7xl mx-auto px-4 lg:px-6">
+
+    <div class="max-w-3xl mx-auto text-center mb-14">
+
+      <p class="inline-flex bg-brandOrange/10 text-brandOrange px-5 py-2 rounded-full font-bold mb-4">
+        <i class="bi bi-patch-check-fill mr-2"></i>
+        Why Choose Us
+      </p>
+
+      <h2 class="text-3xl lg:text-5xl font-extrabold mb-5">
+        Marketing That Looks Good And Performs Better
+      </h2>
+
+      <p class="text-gray-600 leading-8">
+        We combine creative thinking, campaign planning, analytics, and transparent reporting to help your brand grow with confidence.
+      </p>
+
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-7">
+
+      <!-- Card 1 -->
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/data-driven.jpg"
+             alt="Data Driven"
+             class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-bar-chart-line"></i>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+          <h5 class="text-2xl font-extrabold mb-3">
+            Data-Driven Approach
+          </h5>
+
+          <p class="text-white/80 leading-7">
+            Campaigns are optimized with real performance insights, not guesswork.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/omnichannel.jpg"
+             alt="Omnichannel Expertise"
+             class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-diagram-3"></i>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+          <h5 class="text-2xl font-extrabold mb-3">
+            Omnichannel Expertise
+          </h5>
+
+          <p class="text-white/80 leading-7">
+            Search, social, content, email, web, and paid media work together.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/transparency.jpg"
+             alt="Complete Transparency"
+             class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-eye"></i>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+          <h5 class="text-2xl font-extrabold mb-3">
+            Complete Transparency
+          </h5>
+
+          <p class="text-white/80 leading-7">
+            Clear updates, clean reports, and full clarity on campaign performance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="group relative rounded-[30px] overflow-hidden min-h-[420px] shadow-2xl bg-black">
+        <img src="image/performance-focused.jpg"
+             alt="Performance Focused"
+             class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition duration-700">
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/55 to-transparent"></div>
+
+        <div class="absolute top-5 left-5 w-14 h-14 rounded-2xl bg-brandOrange text-white flex items-center justify-center text-2xl shadow-xl">
+          <i class="bi bi-rocket-takeoff"></i>
+        </div>
+
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-left text-white">
+          <h5 class="text-2xl font-extrabold mb-3">
+            Performance Focused
+          </h5>
+
+          <p class="text-white/80 leading-7">
+            Every strategy is built to support leads, sales, and long-term brand value.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+ <!-- SOLUTIONS -->
+<section id="solutions" class="py-20 lg:py-24 bg-black text-white text-center" data-aos="fade-up">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6">
+
+    <p class="inline-flex bg-brandOrange/20 text-brandOrange px-4 py-2 rounded-full font-bold mb-4">
+      <i class="bi bi-lightning-charge-fill mr-2"></i> Our Solutions
+    </p>
+
+    <h2 class="text-3xl lg:text-5xl font-extrabold mb-5">
+      Complete Digital Marketing Services
+    </h2>
+
+    <p class="max-w-3xl mx-auto text-white/70 mb-12 leading-8">
+      Choose powerful digital solutions that build visibility, increase traffic, and convert your audience into customers.
+    </p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- SEO -->
+      <div class="group bg-white/10 border border-white/10 p-8 rounded-3xl hover:bg-brandOrange transition duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/20 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:rotate-12 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.3-4.3"></path>
+          </svg>
+        </div>
+        <h5 class="font-extrabold text-xl mb-3">SEO</h5>
+        <p class="text-white/70 group-hover:text-white/90 leading-7">Improve your search ranking and bring long-term organic traffic to your website.</p>
+      </div>
+
+      <!-- Social Media Marketing -->
+      <div class="group bg-white/10 border border-white/10 p-8 rounded-3xl hover:bg-brandOrange transition duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/20 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:-rotate-12 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17" cy="7" r="1"></circle>
+          </svg>
+        </div>
+        <h5 class="font-extrabold text-xl mb-3">Social Media Marketing</h5>
+        <p class="text-white/70 group-hover:text-white/90 leading-7">Build brand trust with creative posts, reels, campaigns, and audience engagement.</p>
+      </div>
+
+      <!-- PPC Ads -->
+      <div class="group bg-white/10 border border-white/10 p-8 rounded-3xl hover:bg-brandOrange transition duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/20 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:translate-x-1 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M4 13V6a2 2 0 0 1 2-2h8l6 6v7a2 2 0 0 1-2 2h-6"></path>
+            <path d="M14 4v6h6"></path>
+            <path d="M3 20l5-5 3 3 5-6"></path>
+          </svg>
+        </div>
+        <h5 class="font-extrabold text-xl mb-3">PPC Ads</h5>
+        <p class="text-white/70 group-hover:text-white/90 leading-7">Get fast traffic and quality leads with optimized paid advertising campaigns.</p>
+      </div>
+
+      <!-- Content Marketing -->
+      <div class="group bg-white/10 border border-white/10 p-8 rounded-3xl hover:bg-brandOrange transition duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/20 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:-translate-y-1 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M4 4h16v16H4z"></path>
+            <path d="M8 8h8"></path>
+            <path d="M8 12h8"></path>
+            <path d="M8 16h5"></path>
+          </svg>
+        </div>
+        <h5 class="font-extrabold text-xl mb-3">Content Marketing</h5>
+        <p class="text-white/70 group-hover:text-white/90 leading-7">Use strong content to educate your audience and convert interest into action.</p>
+      </div>
+
+      <!-- Email Marketing -->
+      <div class="group bg-white/10 border border-white/10 p-8 rounded-3xl hover:bg-brandOrange transition duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/20 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:rotate-6 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M4 6h16v12H4z"></path>
+            <path d="M4 7l8 6 8-6"></path>
+          </svg>
+        </div>
+        <h5 class="font-extrabold text-xl mb-3">Email Marketing</h5>
+        <p class="text-white/70 group-hover:text-white/90 leading-7">Nurture leads and reconnect with customers through smart email campaigns.</p>
+      </div>
+
+      <!-- SMO -->
+      <div class="group bg-white/10 border border-white/10 p-8 rounded-3xl hover:bg-brandOrange transition duration-500 hover:-translate-y-2">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/20 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:rotate-180 transition duration-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <path d="M8.6 10.8l6.8-4.6"></path>
+            <path d="M8.6 13.2l6.8 4.6"></path>
+          </svg>
+        </div>
+        <h5 class="font-extrabold text-xl mb-3">SMO</h5>
+        <p class="text-white/70 group-hover:text-white/90 leading-7">Optimize your social platforms for better visibility, trust, and interaction.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ADVANCED -->
+<section id="advanced" class="py-20 lg:py-24 bg-white text-center" data-aos="fade-up">
+  <div class="max-w-7xl mx-auto px-4 lg:px-6">
+
+    <p class="inline-flex bg-brandOrange/10 text-brandOrange px-4 py-2 rounded-full font-bold mb-4">
+      <i class="bi bi-cpu-fill mr-2"></i> Beyond Basics
+    </p>
+
+    <h2 class="text-3xl lg:text-5xl font-extrabold mb-5">
+      Advanced Growth Tools For Modern Brands
+    </h2>
+
+    <p class="max-w-3xl mx-auto text-gray-600 mb-12 leading-8">
+      We use advanced targeting, automation, and modern campaign systems to help your brand stay ahead of competition.
+    </p>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Influencer Marketing -->
+      <div class="group bg-white border border-black/10 p-8 rounded-3xl shadow-xl hover:bg-brandOrange hover:-translate-y-2 transition duration-500">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/15 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:-rotate-12 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="8" cy="8" r="3"></circle>
+            <circle cx="17" cy="7" r="3"></circle>
+            <path d="M3 20c.8-4 3-6 5-6s4.2 2 5 6"></path>
+            <path d="M12 19c.8-3.2 2.7-5 5-5 1.7 0 3.4 1.2 4 5"></path>
+          </svg>
+        </div>
+
+        <h5 class="font-extrabold text-xl mb-3 group-hover:text-white">
+          Influencer Marketing
+        </h5>
+
+        <p class="text-gray-600 group-hover:text-white/90 leading-7">
+          Expand your reach using trusted voices and relevant creator partnerships.
+        </p>
+      </div>
+
+      <!-- Marketing Automation -->
+      <div class="group bg-white border border-black/10 p-8 rounded-3xl shadow-xl hover:bg-brandOrange hover:-translate-y-2 transition duration-500">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/15 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:rotate-180 transition duration-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M4 4v6h6"></path>
+            <path d="M20 20v-6h-6"></path>
+            <path d="M6 10a7 7 0 0 1 11.9-4.9"></path>
+            <path d="M18 14a7 7 0 0 1-11.9 4.9"></path>
+          </svg>
+        </div>
+
+        <h5 class="font-extrabold text-xl mb-3 group-hover:text-white">
+          Marketing Automation
+        </h5>
+
+        <p class="text-gray-600 group-hover:text-white/90 leading-7">
+          Save time with automated lead flows, follow-ups, and campaign workflows.
+        </p>
+      </div>
+
+      <!-- Programmatic Ads -->
+      <div class="group bg-white border border-black/10 p-8 rounded-3xl shadow-xl hover:bg-brandOrange hover:-translate-y-2 transition duration-500">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/15 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:translate-x-1 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="8"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M12 2v3"></path>
+            <path d="M12 19v3"></path>
+            <path d="M2 12h3"></path>
+            <path d="M19 12h3"></path>
+          </svg>
+        </div>
+
+        <h5 class="font-extrabold text-xl mb-3 group-hover:text-white">
+          Programmatic Ads
+        </h5>
+
+        <p class="text-gray-600 group-hover:text-white/90 leading-7">
+          Reach the right audience with smarter ad placement and targeting systems.
+        </p>
+      </div>
+
+      <!-- AI Targeting -->
+      <div class="group bg-white border border-black/10 p-8 rounded-3xl shadow-xl hover:bg-brandOrange hover:-translate-y-2 transition duration-500">
+        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-brandOrange/15 flex items-center justify-center group-hover:bg-white/20 transition">
+          <svg class="w-9 h-9 text-brandOrange group-hover:text-white group-hover:scale-125 group-hover:rotate-12 transition duration-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="6" y="6" width="12" height="12" rx="3"></rect>
+            <path d="M9 2v4"></path>
+            <path d="M15 2v4"></path>
+            <path d="M9 18v4"></path>
+            <path d="M15 18v4"></path>
+            <path d="M2 9h4"></path>
+            <path d="M2 15h4"></path>
+            <path d="M18 9h4"></path>
+            <path d="M18 15h4"></path>
+            <circle cx="12" cy="12" r="2"></circle>
+          </svg>
+        </div>
+
+        <h5 class="font-extrabold text-xl mb-3 group-hover:text-white">
+          AI Targeting
+        </h5>
+
+        <p class="text-gray-600 group-hover:text-white/90 leading-7">
+          Use predictive audience insights to improve engagement and conversions.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CTA -->
+<!-- CTA SECTION -->
+<section class="relative overflow-hidden py-24 lg:py-32">
+
+  <!-- Background Image -->
+  <img
+    src="image/cta.png"
+    alt="Digital Marketing Agency"
+    class="absolute inset-0 w-full h-full object-cover"
+  >
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/70"></div>
+
+  <!-- Content -->
+  <div class="relative z-10 max-w-5xl mx-auto px-4 text-center text-white">
+
+    <div class="inline-flex items-center gap-2 bg-brandOrange/20 border border-brandOrange/30 px-5 py-2 rounded-full font-semibold mb-6">
+      <i class="bi bi-rocket-takeoff-fill text-brandOrange"></i>
+      Let's Grow Together
+    </div>
+
+    <h2 class="text-4xl lg:text-6xl font-extrabold leading-tight mb-6">
+      Ready To Elevate <span class="text-brandOrange">Your Brand?</span>
+    </h2>
+
+    <p class="max-w-3xl mx-auto text-lg lg:text-xl text-white/80 leading-8 mb-10">
+      Let’s create a practical digital marketing strategy that brings your brand
+      more reach, more leads, and better growth.
+    </p>
+
+    <a href="#contact"
+       class="inline-flex items-center gap-3 bg-brandOrange text-white px-8 py-4 rounded-full font-bold text-lg shadow-2xl hover:bg-white hover:text-black transition duration-300">
+      <i class="bi bi-chat-dots-fill"></i>
+      Contact Us Now
+    </a>
+
+  </div>
+
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-black text-white">
+    <div class="max-w-7xl mx-auto px-4 lg:px-6">
+      <div class="grid lg:grid-cols-2 gap-8">
+
+        <div class="bg-white/10 border border-white/10 rounded-3xl p-8" data-aos="fade-right">
+          <p class="inline-flex bg-brandOrange/20 text-brandOrange px-4 py-2 rounded-full font-bold mb-5">
+            <i class="bi bi-chat-dots-fill mr-2"></i> Contact
+          </p>
+
+          <h3 class="text-3xl font-extrabold mb-6">Let’s Discuss Your Campaign</h3>
+
+          <p class="mb-4 text-white/80">
+            <i class="bi bi-envelope-fill text-brandOrange mr-2"></i> info@umnni.com
+          </p>
+
+          <p class="mb-4 text-white/80">
+            <i class="bi bi-telephone-fill text-brandOrange mr-2"></i> (+91) 9911067461
+          </p>
+
+          <p class="text-white/80 leading-7">
+            <i class="bi bi-geo-alt-fill text-brandOrange mr-2"></i>
+            Chamber No-6, Panchmarhi Tower, Kaushambi, Ghaziabad
+          </p>
+
+          <div class="flex gap-3 mt-8">
+            <a href="https://www.facebook.com/umnniadvertising" target="_blank" class="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com/umnniadvertising" target="_blank" class="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/company/umnniadvertising" target="_blank" class="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://www.youtube.com/@umnniadvertising" target="_blank" class="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-brandOrange transition">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white/10 border border-white/10 rounded-3xl p-8" data-aos="fade-left">
+          <h3 class="text-3xl font-extrabold mb-6">Send Us A Message</h3>
+
+          <form id="contactform" method="POST" action="contactform.php" novalidate>
+            <input id="contactName" name="name" type="text" placeholder="Your Name" class="w-full mb-4 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-brandOrange">
+            <input id="contactEmail" name="email" type="email" placeholder="Your Email" class="w-full mb-4 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-brandOrange">
+            <input id="contactPhone" name="number" type="text" placeholder="Your Phone Number" class="w-full mb-4 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-brandOrange">
+            <textarea id="contactMessage" name="message" rows="5" maxlength="250" placeholder="Your Message" class="w-full mb-4 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-brandOrange"></textarea>
+
+            <button class="w-full bg-brandOrange text-white py-3 rounded-full font-bold hover:bg-white hover:text-black transition">
+              Submit Message
+            </button>
+
+            <p id="formMsg" class="text-center mt-3 font-semibold min-h-6"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-white/60 text-center py-6 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <p>© 2026 UMNNI Advertising. All Rights Reserved. | info@umnni.com | (+91) 9911067461</p>
+    </div>
+  </footer>
+
+  <!-- FIXED CONNECT BUTTON -->
+<a href="#contact"
+   class="fixed right-[-52px] top-1/2 -translate-y-1/2 -rotate-90 z-50 bg-brandOrange text-white px-7 py-3 rounded-t-xl rounded-b-none font-bold shadow-xl hover:bg-black transition">
+   Connect Now
+</a>
+
+  <script src="aos-master/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
